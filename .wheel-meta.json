@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1139,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-154",
+  "project": "garage-door-repair-services-a5baa2c9c5a762086f86aac215a746a3b9f",
+  "parent_t1_ref": "garagedoorrepairsaustralia-012",
+  "node_role": "buffer",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repair services",
+  "intended_url": "https://aumedia.neocities.org/garage-door-repair-services-a5baa2c9c5a762086f86aac215a746a3b9f/",
+  "tier": "T2",
+  "writeback_nonce": "f99100c552760dc3",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/garage-door-repair-services/",
+      "anchor": "this garage door repair services guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
